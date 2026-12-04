@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#170d2b">
+  <meta name="description" content="A little birthday universe made with love for Niru Didi, from Alok.">
+  <title>Happy Birthday Niru Didi ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <div class="glow glow-one" aria-hidden="true"></div>
+  <div class="glow glow-two" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Birthday home"><span class="brand-mark">✦</span> a little universe</a>
+    <button class="music-toggle" id="musicToggle" type="button" aria-pressed="false">
+      <span class="music-icon">♫</span><span id="musicLabel">Play our song</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span></span> A day made a little more magical</p>
+        <p class="tiny-intro">For someone who makes life brighter</p>
+        <h1>Happy Birthday,<br><em>Niru Didi</em><span class="sparkle">✧</span></h1>
+        <p class="hero-text">Some people make the world feel warmer just by being in it. Today, the universe celebrates one of them.</p>
+        <a class="primary-button" href="#letter">Open your surprise <span>↗</span></a>
+        <div class="signature">With lots of love, <strong>Alok</strong></div>
+      </div>
+      <div class="hero-art reveal" aria-label="Decorative birthday illustration">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="moon">☾</div>
+        <div class="cake-card">
+          <div class="cake-spark">✧</div>
+          <div class="candle"><i></i></div>
+          <div class="cake-top"></div><div class="cake-middle"></div><div class="cake-bottom"></div>
+          <div class="cake-plate"></div>
+          <span class="cake-flower flower-a">✿</span><span class="cake-flower flower-b">✦</span>
+        </div>
+        <span class="floating f1">✧</span><span class="floating f2">♡</span><span class="floating f3">✦</span>
+        <div class="art-caption">a wish, wrapped in stardust</div>
+      </div>
+      <a class="scroll-cue" href="#memories"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section memories-section" id="memories">
+      <div class="section-heading reveal">
+        <p class="eyebrow">THE LITTLE THINGS WE KEEP</p>
+        <h2>Our favourite <em>memories</em></h2>
+        <p>A few moments, a thousand feelings. Add your favourite photos here and make this space yours.</p>
+      </div>
+      <div class="gallery" id="gallery">
+        <figure class="memory-card memory-tall reveal">
+          <img src="assets/photos/photo-1.jpg" alt="A favourite memory with Niru Didi" onerror="this.closest('figure').classList.add('empty-photo')">
+          <figcaption><span>01</span> A moment to remember</figcaption>
+        </figure>
+        <figure class="memory-card reveal">
+          <img src="assets/photos/photo-2.jpg" alt="A happy memory" onerror="this.closest('figure').classList.add('empty-photo')">
+          <figcaption><span>02</span> Little joys, big smiles</figcaption>
+        </figure>
+        <figure class="memory-card reveal">
+          <img src="assets/photos/photo-3.jpg" alt="A special family moment" onerror="this.closest('figure').classList.add('empty-photo')">
+          <figcaption><span>03</span> Always worth a smile</figcaption>
+        </figure>
+      </div>
+      <p class="photo-hint">Your photos go in <code>assets/photos/</code> — name them <code>photo-1.jpg</code>, <code>photo-2.jpg</code> and <code>photo-3.jpg</code>.</p>
+    </section>
+
+    <section class="quote-section section">
+      <div class="quote-orb">“</div>
+      <blockquote class="reveal">The best gifts aren't wrapped in paper.<br>They're wrapped in <em>love, laughter, and memories.</em></blockquote>
+      <p class="quote-credit">— A little birthday truth</p>
+    </section>
+
+    <section class="letter-section section" id="letter">
+      <div class="letter-wrap reveal">
+        <div class="letter-top"><span>✦ A NOTE FOR YOU ✦</span><span>05 · 12 · 2026</span></div>
+        <div class="letter-content">
+          <p class="eyebrow">DEAR NIRU DIDI,</p>
+          <h2>A little note,<br><em>from my heart.</em></h2>
+          <p>Happy Birthday, Didi! ❤️</p>
+          <p>I hope your special day brings you as much happiness as you bring to the people around you. Thank you for being you — for the care, the laughter, and all the little things that make you so special.</p>
+          <p>May this new year of your life be filled with beautiful surprises, good health, endless smiles, and dreams coming true. You deserve all the happiness in the world.</p>
+          <p class="letter-love">Keep shining, always. ✨</p>
+          <div class="letter-sign">With love, <strong>Alok</strong></div>
+        </div>
+        <div class="letter-bottom">MADE WITH ♡ JUST FOR YOU</div>
+      </div>
+    </section>
+
+    <section class="wish-section section">
+      <div class="wish-inner reveal">
+        <div class="wish-icon">✧</div>
+        <p class="eyebrow">MAKE A WISH</p>
+        <h2>One more year<br>to <em>shine brighter.</em></h2>
+        <p>Close your eyes, make a wish, and let the magic find you.</p>
+        <button class="wish-button" id="wishButton" type="button">Send a little birthday magic <span>✦</span></button>
+        <p class="wish-result" id="wishResult" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-star">✦</div>
+    <p>To Niru Didi, with all my love.</p>
+    <span>MADE WITH LOVE BY ALOK · 2026</span>
+  </footer>
+
+  <audio id="birthdayMusic" loop preload="none">
+    <source src="assets/music/birthday-song.mp3" type="audio/mpeg">
+  </audio>
+  <script src="script.js"></script>
+</body>
+</html>
